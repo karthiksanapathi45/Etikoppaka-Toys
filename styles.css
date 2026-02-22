@@ -1,0 +1,147 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f9f6f2, #f1e3d3);
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #8b4513, #a0522d);
+    color: white;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+/* Products Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Desktop default */
+    gap: 25px;
+    padding: 40px;
+}
+
+/* Product Card */
+.product {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.product img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+.product:hover img {
+    transform: scale(1.08);
+}
+
+/* Text */
+.product h2 {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+.product p {
+    margin-top: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Button */
+button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #25D366, #128C7E);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* 📱 Tablet View (2 columns) */
+@media (max-width: 992px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px;
+    }
+}
+
+/* 📱 Mobile View (1 column) */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+/* Floating WhatsApp Button */
+.float-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+    
+}
+
+/* Floating Channel Button */
+.float-channel {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background: #128C7E;
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
